@@ -1,0 +1,35 @@
+[user]
+	name = EshanthsaiVanam
+	email = eshanth10@gmail.com
+
+[init]
+	defaultBranch = main
+
+[pull]
+	rebase = true
+
+[push]
+	default = current
+	autoSetupRemote = true
+
+[core]
+	editor = code --wait
+	autocrlf = input
+	excludesfile = ~/.gitignore_global
+
+[diff]
+	colorMoved = default
+
+[color]
+	ui = auto
+
+[alias]
+	st = status -sb
+	co = checkout
+	br = branch
+	cm = commit -m
+	cane = commit --amend --no-edit
+	last = log -1 HEAD --stat
+	lg = log --graph --pretty=format:'%Cred%h%Creset -%C(yellow)%d%Creset %s %Cgreen(%cr)' --abbrev-commit
+	uncommit = reset --soft HEAD^
+	unstage = reset HEAD --
