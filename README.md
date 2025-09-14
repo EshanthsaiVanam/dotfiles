@@ -22,3 +22,5 @@ bash install.sh
 ## Use at your own risk
 
 These are tuned for my preferences. If you're going to copy anything, read it first.
+
+The install script is idempotent: re-running just refreshes the symlinks.
