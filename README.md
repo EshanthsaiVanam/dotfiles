@@ -2,7 +2,7 @@
 
 Personal configuration files I keep synced across machines.
 
-Pretty minimal - git config, editor settings, a few shell aliases, tmux config.
+Minimal - git config, editor settings, a few shell aliases, tmux config.
 
 ## Layout
 
